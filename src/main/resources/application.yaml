@@ -1,0 +1,25 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /springdb
+
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/springdb"
+    username: root
+    password: 123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  signerKey: "8181e62638087d02c397926f33b43e06f074e6afb5c202f4eff3744477560031"
+  valid-duration: 5
+  refreshable-duration: 120
+
+logging:
+  level:
+    org.springframework: DEBUG
+
+
